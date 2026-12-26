@@ -124,12 +124,13 @@ function uusi(id){
 function paljasta(){
  auki=true;$('kortti').classList.add('kaanto');$('otsikko').textContent='Vastaus';$('vastaus').hidden=false;$('vastaus').textContent=nyt.a;
  for(const l of $('vaihdot').children)l.classList.toggle('oikein',l.textContent===nyt.a||nyt.a.startsWith(l.textContent+' ('));
- $('nappi').textContent='Seuraava kysymys';elavoita();
+ $('nappi').textContent='Sulje kysymys';elavoita();
 }
 function reitti(){const id=location.hash.slice(1),on=Object.hasOwn(KATEGORIAT,id);$('alku').hidden=on;$('peli').hidden=!on;if(on)uusi(id);scrollTo(0,0)}
 for(const id in KATEGORIAT){const b=document.createElement('button');b.innerHTML=kuva(id)+'<b></b>';b.lastChild.textContent=KATEGORIAT[id].n;b.onclick=()=>location.hash=id;$('ruudukko').append(b)}
-$('nappi').onclick=()=>auki?uusi(nyt.id):paljasta();
-$('takaisin').onclick=()=>{location.hash=''};
+const sulje=()=>{location.hash=''};
+$('nappi').onclick=()=>auki?sulje():paljasta();
+$('takaisin').onclick=sulje;
 addEventListener('hashchange',reitti);reitti();
 </script>
 </body>
