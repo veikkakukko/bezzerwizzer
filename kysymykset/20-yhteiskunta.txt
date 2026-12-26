@@ -22,7 +22,7 @@ Missä kaupungissa sijaitsee Kansainvälinen tuomioistuin?|Haagissa
 
 Mikä on Suomen yleinen hätänumero?|112
 Mihin numeroon Suomessa soitetaan, kun tarvitsee kiireellistä päivystysapua mutta ei ole hengenvaaraa?|116 117:ään
-Minkä ikäisenä Suomessa voi suorittaa B-ajokortin ilman poikkeuslupaa?|18-vuotiaana
+Minkä ikäisenä Suomessa saa yleensä B-ajokortin ilman poikkeuslupaa?|18-vuotiaana
 Mikä on Suomessa taajaman yleisnopeusrajoitus?|50 km/h
 Mikä on Suomen moottoriteiden suurin sallittu nopeus?|120 km/h
 Mikä on rattijuopumuksen promilleraja Suomessa?|0,5 promillea
@@ -64,7 +64,7 @@ Mistä sanoista tulee lyhenne Supo?|Suojelupoliisi
 Mikä on Suomen ankarin rangaistus?|Elinkautinen vankeus
 Mikä on Ruotsin valtion alkoholimyymäläketjun nimi?|Systembolaget
 
-Kuinka monta asukasta Suomessa on suunnilleen?|5,6 miljoonaa|4,6 miljoonaa;5,6 miljoonaa;6,6 miljoonaa;7,6 miljoonaa
+Kuinka monta asukasta Suomessa on suunnilleen?|5,7 miljoonaa|4,7 miljoonaa;5,7 miljoonaa;6,7 miljoonaa;7,7 miljoonaa
 Mikä on Suomen väkiluvultaan suurin kaupunki Helsingin jälkeen?|Espoo
 Mikä on väkiluvultaan Suomen kolmanneksi suurin kaupunki?|Tampere
 Kuinka monta kuntaa Ahvenanmaalla on?|16|10;16;22;28

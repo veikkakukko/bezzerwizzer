@@ -610,7 +610,7 @@ const KATEGORIAT={
 "Kolme"
 ],
 [
-"Kuka suunnitteli Karuselli-tuolin, jonka sanotaan saaneen muotonsa lumihankeen tehdystä istuinjäljestä?",
+"Kuka suunnitteli lasikuituisen Karuselli-tuolin, joka tuli markkinoille 1960-luvun puolivälissä?",
 "Yrjö Kukkapuro (1933–2025)"
 ],
 [
@@ -3673,7 +3673,7 @@ const KATEGORIAT={
 "Happea"
 ],
 [
-"Mikä suomalainen marja tunnetaan nimellä \"Lapin kulta\"?",
+"Mikä suomalainen marja on kuvattu Suomen kahden euron kolikkoon?",
 "Lakka (hilla)"
 ],
 [
@@ -3689,8 +3689,8 @@ const KATEGORIAT={
 "Leskenlehti"
 ],
 [
-"Millä kasvilla on harmaat siemenhaituvat, joihin lapset puhaltavat?",
-"Voikukalla"
+"Minkä keltakukkaisen kasvin siemenpalloon lapset puhaltavat, jotta haivenet lentävät?",
+"Voikukan"
 ],
 [
 "Mikä valkoinen sieni on Suomen myrkyllisimpiä?",
@@ -8050,7 +8050,7 @@ const KATEGORIAT={
 "116 117:ään"
 ],
 [
-"Minkä ikäisenä Suomessa voi suorittaa B-ajokortin ilman poikkeuslupaa?",
+"Minkä ikäisenä Suomessa saa yleensä B-ajokortin ilman poikkeuslupaa?",
 "18-vuotiaana"
 ],
 [
@@ -8221,12 +8221,12 @@ const KATEGORIAT={
 ],
 [
 "Kuinka monta asukasta Suomessa on suunnilleen?",
-"5,6 miljoonaa",
+"5,7 miljoonaa",
 [
-"4,6 miljoonaa",
-"5,6 miljoonaa",
-"6,6 miljoonaa",
-"7,6 miljoonaa"
+"4,7 miljoonaa",
+"5,7 miljoonaa",
+"6,7 miljoonaa",
+"7,7 miljoonaa"
 ]
 ],
 [

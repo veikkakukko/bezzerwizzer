@@ -75,11 +75,11 @@ Mikä vihreä aine mahdollistaa yhteyttämisen?|Lehtivihreä (klorofylli)
 Mitä kaasua kasvit ottavat ilmasta yhteyttäessään?|Hiilidioksidia
 Mitä kaasua yhteyttämisessä vapautuu?|Happea
 
-Mikä suomalainen marja tunnetaan nimellä "Lapin kulta"?|Lakka (hilla)
+Mikä suomalainen marja on kuvattu Suomen kahden euron kolikkoon?|Lakka (hilla)
 Mikä marja on Suomen metsissä punainen, kirpeä ja kasvaa ainavihreässä varvussa?|Puolukka
 Mikä kevätkukka tunnetaan myös nimellä Hepatica nobilis?|Sinivuokko
 Mikä keltainen kevätkukka ilmestyy pientareille ensimmäisten joukossa?|Leskenlehti
-Millä kasvilla on harmaat siemenhaituvat, joihin lapset puhaltavat?|Voikukalla
+Minkä keltakukkaisen kasvin siemenpalloon lapset puhaltavat, jotta haivenet lentävät?|Voikukan
 Mikä valkoinen sieni on Suomen myrkyllisimpiä?|Valkokärpässieni
 Mikä myrkyllinen sieni on punainen ja valkotäpläinen?|Punakärpässieni
 Mikä keltainen ruokasieni on latinaksi Cantharellus cibarius?|Keltavahvero (kantarelli)
