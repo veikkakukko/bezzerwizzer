@@ -1,0 +1,6 @@
+.claude/
+.DS_Store
+fix.py
+tuki.py
+vuodet.py
+epavarmat*.txt

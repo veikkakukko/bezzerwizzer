@@ -1,0 +1,109 @@
+Mikä on Nintendon viiksekäs putkimies?|Mario
+Mikä on Marion veljen nimi?|Luigi
+Mikä on Nintendon Zelda-pelien päähenkilön nimi?|Link
+Mikä on tunnetuin Pokémon, keltainen sähköhiiri?|Pikachu
+Minkä värinen siili Sonic on?|Sininen
+Mikä yritys kehitti Sonic-pelit?|Sega
+Mikä on maailman myydyin videopeli, jossa rakennetaan kuutioista?|Minecraft
+Kuka ruotsalainen loi Minecraftin?|Markus "Notch" Persson (s. 1979)
+Minkä maalainen Tetriksen kehittäjä Aleksei Pažitnov on?|Venäläinen
+Kuinka monesta neliöstä jokainen Tetriksen palikka koostuu?|Neljästä
+
+Mikä keltainen pelihahmo syö pisteitä ja pakenee haamuja sokkelossa?|Pac-Man
+Mikä suomalainen studio kehitti Max Paynen ja Alan Waken?|Remedy
+Mikä suomalainen studio on tehnyt pelit "Clash of Clans" ja "Hay Day"?|Supercell
+Mikä suomalainen studio on kehittänyt Trine-pelit?|Frozenbyte
+Mikä on RedLynxin moottoripyörillä ajettavan temppurata-pelisarjan nimi?|Trials
+Mikä suomalainen peli sijoittuu 1990-luvun maaseudulle, jossa kootaan Satsumaa?|My Summer Car
+Mikä Colossal Orderin kaupunginrakennuspeli ilmestyi vuonna 2015?|Cities: Skylines
+Mikä oli Nokian puhelimista tuttu matopeli?|Snake
+Mikä vuonna 2000 julkaistu Nokian puhelin tunnetaan nettimeemeissä tuhoutumattomuudestaan?|Nokia 3310
+Minkä nimisessä pelissä hyökätään lintusilla vihreiden possujen kimppuun?|Angry Birdsissä
+
+Mikä yritys valmistaa PlayStation-konsoleita?|Sony
+Mikä oli Nintendon vuonna 1989 julkaisema käsikonsoli?|Game Boy
+Mikä Nintendon liikeohjattava konsoli tuli markkinoille vuonna 2006?|Wii
+Mikä Nintendon konsoli toimii sekä kädessä että telakassa ja julkaistiin 2017?|Switch
+Mikä 1980-luvun kotitietokone oli Suomessa suosittu ja sen lyhenne on C64?|Commodore 64
+Mikä kotitietokone tunnettiin mallinumerosta 500 ja Commodoren tuotteena?|Amiga
+Mikä pelisarja sijoittuu Los Santosin ja Liberty Cityn kaltaisiin kaupunkeihin?|Grand Theft Auto (GTA)
+Mikä on The Sims -pelien fiktiivisen kielen nimi?|Simlish
+Mikä Blizzardin nettiroolipeli sijoittuu Azerothiin?|World of Warcraft
+Mistä sanoista tulee pelityypin lyhenne RPG?|Role-playing game (roolipeli)
+
+Mikä on Fortnitesta tuttu pelimuoto, jossa viimeinen hengissä oleva voittaa?|Battle royale
+Mikä Riot Gamesin peli tunnetaan lyhenteellä LoL?|League of Legends
+Mikä Valven ammuntapeli tunnetaan lyhenteellä CS?|Counter-Strike
+Missä pelisarjassa päähenkilö Gordon Freeman käyttää sorkkarautaa?|Half-Lifessa
+Minkälaisella pallolla Pokémoneja pyydystetään?|Poké-pallolla
+Kuinka monta ruutua on shakkilaudalla?|64
+Mikä shakkinappula liikkuu L-kirjaimen muotoisesti?|Ratsu
+Kuinka monta sotilasta shakkipelaajalla on alussa?|Kahdeksan
+Miksi kutsutaan shakin siirtoa, jossa kuningas ja torni siirtyvät samalla vuorolla?|Tornitukseksi (linnoitukseksi)
+Mikä IBM:n tietokone voitti shakkimestari Garri Kasparovin vuonna 1997?|Deep Blue
+
+Mitä lautapeliä AlphaGo-tekoäly pelasi Lee Sedolia vastaan?|Gota
+Mikä on kiinteistöjen ostamiseen perustuva klassinen lautapeli?|Monopoli
+Mikä suomalainen lautapeliklassikko lähettää pelaajat etsimään jalokiveä Afrikasta?|Afrikan tähti
+Kuka loi Afrikan tähden?|Kari Mannerla (1930–2006)
+Mistä kaupungeista Afrikan tähden pelaajat voivat aloittaa?|Kairosta tai Tangerista
+Missä lautapelissä muodostetaan sanoja kirjainlaatoista?|Scrabblessa (Alfapetissa)
+Missä lautapelissä vaihdetaan savea, puuta, viljaa, lammasta ja malmia?|Catanin uudisasukkaissa
+Mikä lautapeli on nimetty Etelä-Ranskan linnoituskaupungin mukaan?|Carcassonne
+Missä lautapelissä epäillään muun muassa eversti Sinappia?|Cluedossa
+Kuinka monta korttia on tavallisessa korttipakassa ilman jokereita?|52
+
+Mikä on pokerin paras mahdollinen käsi?|Kuningasvärisuora (royal flush)
+Mikä pokerikäsi koostuu kolmosista ja parista?|Täyskäsi
+Mitä maata kutsutaan englanniksi sanalla "hearts"?|Herttaa
+Mikä on suurin luku tavallisella ruletilla?|36
+Kuinka monta pistettä tavoitellaan blackjackissa?|21
+Mikä on noppien vastakkaisten sivujen silmälukujen summa?|Seitsemän
+Kuinka monta pientä neliötä on yhdellä klassisen Rubikin kuution sivulla?|Yhdeksän
+Minkä maalainen oli Rubikin kuution keksijä Ernő Rubik?|Unkarilainen
+Mikä japanilainen numeropulma täytetään yhdeksän kertaa yhdeksän ruudukkoon?|Sudoku
+Millä nimellä kutsutaan pasianssia, jossa kortit jaetaan seitsemään pinoon, englanniksi?|Klondike
+
+Kuka kehitti World Wide Webin CERNissä?|Tim Berners-Lee (s. 1955)
+Mistä sanoista tulee lyhenne WWW?|World Wide Web
+Mistä sanoista tulee lyhenne USB?|Universal Serial Bus
+Mistä sanoista tulee lyhenne CPU?|Central Processing Unit (suoritin)
+Mistä sanoista tulee lyhenne GPS?|Global Positioning System
+Mistä sanoista tulee lyhenne PDF?|Portable Document Format
+Mistä sanoista tulee lyhenne SMS?|Short Message Service
+Mistä sanoista tulee lyhenne LED?|Light Emitting Diode (valodiodi)
+Kuinka monta bittiä on yhdessä tavussa?|Kahdeksan
+Kuka suomalainen kehitti Linux-ytimen?|Linus Torvalds (s. 1969)
+
+Mikä eläin on Linuxin maskotti?|Pingviini
+Mikä on Linuxin maskottipingviinin nimi?|Tux
+Minkä keskustelujärjestelmän Jarkko Oikarinen kehitti Oulussa vuonna 1988?|IRC:n
+Mikä on Googlen kehittämä matkapuhelinten käyttöjärjestelmä, jonka tunnus on vihreä robotti?|Android
+Mikä langaton tekniikka on nimetty tanskalaiskuninkaan mukaan?|Bluetooth
+Minä vuonna ensimmäinen iPhone julkaistiin?|2007|2004;2007;2010;2012
+Mikä on Applen puheohjattavan avustajan nimi?|Siri
+Mikä on Amazonin puheohjattavan avustajan nimi?|Alexa
+Mikä OpenAI:n keskustelubotti julkaistiin marraskuussa 2022?|ChatGPT
+Minkä tietoverkon edeltäjä oli Arpanet?|Internetin
+
+Kuka brittiläinen matemaatikko murti Enigma-koodia ja keksi tekoälytestin?|Alan Turing (1912–54)
+Kuka sai puhelimen patentin vuonna 1876?|Alexander Graham Bell (1847–1922)
+Kuka yhdysvaltalainen keksijä tunnetaan hehkulampusta ja fonografista?|Thomas Edison (1847–1931)
+Kuka kehitti painokoneen irtokirjasimineen Mainzissa 1400-luvulla?|Johannes Gutenberg
+Ketkä veljekset lensivät ensimmäisen moottorilennon vuonna 1903?|Wrightin veljekset
+Kuka kehitti höyrykonetta merkittävästi 1700-luvulla ja antoi nimensä tehon yksikölle?|James Watt (1736–1819)
+Kuka ruotsalainen keksi dynamiitin?|Alfred Nobel (1833–96)
+Kuka rakensi ensimmäisen bensiinikäyttöisen auton vuonna 1885?|Carl Benz (1844–1929)
+Mikä moottorityyppi on nimetty saksalaisen Rudolfin mukaan?|Dieselmoottori
+Mikä oli Ranskan ja Britannian yliäänimatkustajalentokone?|Concorde
+
+Mikä oli saksalainen ilmalaiva, joka syttyi tuleen Lakehurstissä vuonna 1937?|Hindenburg
+Mikä yhdysvaltalainen avaruussukkula tuhoutui paluussaan vuonna 2003?|Columbia
+Mikä on Elon Muskin avaruusyhtiö?|SpaceX
+Mikä on maailman pisin rautatietunneli, joka kulkee Sveitsin Alppien alitse?|Gotthardin pohjatunneli
+Minkä kahden maan välillä kulkee Kanaalitunneli?|Ranskan ja Iso-Britannian
+Mikä on Japanin nopeiden luotijunien nimi?|Shinkansen
+Missä kaupungissa sijaitsee Valmet Automotiven autotehdas?|Uudessakaupungissa
+Minkä automerkin malleja Uudenkaupungin tehdas valmisti vuodesta 1969 alkaen?|Saabin
+Mitä energianlähdettä hyödynnetään Olkiluodossa ja Loviisassa?|Ydinvoimaa
+Minä vuonna Harri Holkeri soitti maailman ensimmäisen virallisen GSM-puhelun?|1991|1985;1991;1996;2000

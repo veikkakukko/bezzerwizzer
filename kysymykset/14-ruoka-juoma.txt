@@ -1,0 +1,109 @@
+Mitä jauhoja karjalanpiirakan kuoreen perinteisesti käytetään?|Ruisjauhoja
+Minkä kaupungin torin erikoisuus on mustamakkara?|Tampereen
+Mitä hilloa mustamakkaran kanssa perinteisesti syödään?|Puolukkahilloa
+Mikä kala leivotaan perinteisesti kalakukkoon ahvenen ohella?|Muikku
+Minkä kaupungin perinneruoka kalakukko on?|Kuopion
+Minkä kaupungin erikoisuuksia ovat atomi ja vety?|Lappeenrannan
+Mikä munkkityyppi on suorakulmainen, hillolla täytetty ja vaaleanpunaisella kuorrutteella silattu?|Possomunkki
+Mikä on tulen ääressä laudalla kypsennetyn lohen nimitys?|Loimulohi
+Mitä juustoa tarjotaan lakkahillon kanssa ja kutsutaan myös narskujuustoksi?|Leipäjuustoa
+Mikä on Kainuun perinteinen avoin piirakka, jossa on perunaa ja puolukkaa?|Rönttönen
+
+Mitä keittoa Suomessa syödään perinteisesti torstaisin?|Hernekeittoa
+Mitä jälkiruokaa syödään torstaina hernekeiton jälkeen?|Pannukakkua
+Mistä juureksesta valmistetaan borssikeittoa?|Punajuuresta
+Mikä perinteinen joulusalaatti sisältää punajuurta, porkkanaa ja perunaa?|Rosolli
+Mitä lipeässä liotettua kalaa syödään jouluna?|Lipeäkalaa
+Mitä maustetta on perinteisesti pullataikinassa?|Kardemummaa
+Mitä hilloa on perinteisesti joulutortun keskellä?|Luumuhilloa
+Mikä maustesuola antaa salmiakille sen maun?|Ammoniumkloridi (salmiakkisuola)
+Mitä kasvia tarvitaan lakritsin valmistukseen?|Lakritsikasvia (lakritsijuurta)
+Minkä marjan hilloa on runebergintortun päällä?|Vadelman
+
+Mikä on hummuksen pääraaka-aine?|Kikherne
+Mistä valmistetaan falafelia?|Kikherneistä (tai härkäpavuista)
+Mistä valmistetaan tahinia?|Seesaminsiemenistä
+Mistä kasviksesta valmistetaan guacamolea?|Avokadosta
+Mistä valmistetaan tofua?|Soijapavuista
+Mitä on sushin yhteydessä tarjottava vihreä, tulinen tahna?|Wasabia
+Mitä merilevää käytetään maki-rullissa?|Noria
+Mikä on raa'asta kalasta viipaloitu japanilainen annos ilman riisiä?|Sashimi
+Mikä on korealainen hapatettu kaaliruoka?|Kimchi
+Mikä on vietnamilainen nuudelikeitto?|Pho
+
+Mikä on espanjalainen kylmä tomaattikeitto?|Gazpacho
+Mistä Espanjan kaupungista paella on kotoisin?|Valenciasta
+Mitä simpukoita on belgialaisessa moules frites -annoksessa?|Sinisimpukoita
+Mikä mauste on maailman kallein painon mukaan?|Sahrami
+Mistä kasvin osasta saadaan inkivääri?|Juurakosta
+Mistä mausteesta curryjauhe saa keltaisen värinsä?|Kurkumasta
+Mikä yrttiseos on nimetty eteläranskalaisen maakunnan mukaan?|Herbes de Provence (Provencen yrtit)
+Mistä yrtistä valmistetaan perinteinen genovalainen pesto?|Basilikasta
+Mitä siemeniä genovalaisessa pestossa on?|Pinjansiemeniä
+Mikä on Margherita-pizzan yrtti?|Basilika
+
+Mitä juustoa käytetään perinteisesti tiramisussa?|Mascarponea
+Mistä eläimestä perinteisen mozzarella di bufalan maito saadaan?|Puhvelista
+Minkä eläimen maidosta tehdään roquefortia?|Lampaan
+Minkä maalainen juusto on feta?|Kreikkalainen
+Minkä maalainen juusto on gouda?|Hollantilainen
+Minkä maalainen juusto on cheddar?|Englantilainen
+Minkä maalainen juusto on gruyère?|Sveitsiläinen
+Minkä maalainen juusto on manchego?|Espanjalainen
+Mikä on kyproslainen grillattava juusto?|Halloumi
+Mikä sveitsiläinen ruoka valmistetaan sulatetusta juustosta?|Fondue
+
+Minkä muotoista on farfalle-pasta?|Rusetin (perhosen)
+Mitä tarkoittaa pastan kypsyysaste "al dente"?|Hampaisiin tuntuvaa, napakkaa
+Mitkä ovat carbonaran perinteiset pääraaka-aineet pastan ja pippurin lisäksi?|Kananmuna, juusto ja guanciale
+Mikä seuraavista ei kuulu perinteiseen carbonaraan?|Kerma|Kananmuna;Pecorino;Kerma;Mustapippuri
+Mistä kaupungista ossobuco on kotoisin?|Milanosta
+Mikä on lasagnen valkoinen, voista, jauhoista ja maidosta tehty kastike?|Bechamel (valkokastike)
+Mikä on ranskalainen kerrostettu kasvispata, josta on tehty Pixar-elokuvakin?|Ratatouille
+Mikä on ranskalainen kalakeitto Marseillesta?|Bouillabaisse
+Mitä on escargot?|Etanoita
+Mitä on foie gras?|Hanhen- tai ankanmaksaa
+
+Mikä on Wienin kuuluisa suklaakakku?|Sacherkakku (Sachertorte)
+Mistä lihasta wieninleike perinteisesti tehdään?|Vasikasta
+Mikä on unkarilainen paprikalla maustettu pata?|Gulassi
+Mikä on Skotlannin kansallisruoka, joka valmistetaan lampaan sisälmyksistä?|Haggis
+Mikä brittiläinen piirakka valmistetaan lampaan jauhelihasta ja perunamuusista?|Shepherd's pie (paimenen piirakka)
+Mikä on kreikkalainen jogurtti-kurkkukastike?|Tsatsiki
+Mikä on kreikkalainen munakoiso-jauhelihavuoka?|Moussaka
+Mikä on turkkilainen lehtitaikinasta, pähkinöistä ja siirapista tehty jälkiruoka?|Baklava
+Mikä on meksikolainen ruoka, jossa täytetty maissitortilla syödään taitettuna?|Taco
+Mikä australialais-uusiseelantilainen marenkikakku on nimetty venäläisballerinan mukaan?|Pavlova
+
+Mistä viljasta tehdään sakea?|Riisistä
+Mistä kasvista tehdään tequilaa?|Agavesta
+Mistä raaka-aineesta rommi tislataan?|Sokeriruo'osta (melassista)
+Millä marjalla gini maustetaan?|Katajanmarjalla
+Mistä valmistetaan siideriä?|Omenista
+Minkä maan viskejä ovat Islay-viskit?|Skotlannin
+Mistä maakunnasta samppanja saa nimensä?|Champagnesta
+Mikä on italialainen kuohuviini, joka on nimetty Triesten lähellä olevan kylän mukaan?|Prosecco
+Mikä portugalilainen väkevöity viini on nimetty kaupungin mukaan?|Portviini
+Mikä espanjalainen väkevöity viini on kotoisin Jerezistä?|Sherry
+
+Mitä ainesosia on mojitossa rommin lisäksi?|Limeä, sokeria, minttua ja soodavettä
+Mikä cocktail sisältää vodkaa ja tomaattimehua?|Bloody Mary
+Mikä cocktail sisältää tequilaa, appelsiinilikööriä ja limettiä?|Margarita
+Mitkä kolme juomaa ovat negronissa?|Gini, Campari ja punainen vermutti
+Mikä brasilialainen cocktail tehdään cachaçasta?|Caipirinha
+Mikä kasvi antaa oluelle katkeruuden?|Humala
+Mitkä ovat longdrinkin eli lonkeron perinteiset ainesosat?|Gini ja greippilimonadi
+Minkä tapahtuman vuoksi Hartwallin lonkero kehitettiin?|Helsingin vuoden 1952 olympialaisten
+Missä kaupungissa Karhu-olutta alettiin alun perin valmistaa?|Porissa
+Mikä kahvijuoma tehdään espressosta ja vaahdotetusta maidosta ja on nimetty munkkien kaavun mukaan?|Cappuccino
+
+Mitkä ovat kaksi yleisintä kahvilajia?|Arabica ja robusta
+Mikä maa on maailman suurin kahvintuottaja?|Brasilia
+Mikä tee maustetaan bergamotilla?|Earl Grey
+Mikä japanilainen vihreä teejauhe on suosittu lattejuomissa?|Matcha
+Mistä pavusta suklaa valmistetaan?|Kaakaopavusta
+Mistä marjasta tehdään rusinoita?|Viinirypäleestä
+Mikä kreikkalainen tislattu juoma maistuu anikselta?|Ouzo
+Mikä piikikäs kaakkoisaasialainen hedelmä tunnetaan voimakkaasta hajustaan?|Durian
+Mikä pähkinä on marsipaanin raaka-aine?|Manteli
+Mikä tekee mustasta pastasta (nero di seppia) mustaa?|Mustekalan muste

@@ -1,0 +1,109 @@
+Mikä on veden kemiallinen kaava?|H2O
+Mikä on ruokasuolan kemiallinen nimi?|Natriumkloridi
+Minkä alkuaineen kemiallinen merkki on Fe?|Raudan
+Mitkä kaksi metallia muodostavat pronssin?|Kupari ja tina
+Mitkä kaksi metallia muodostavat messingin?|Kupari ja sinkki
+Minkä alkuaineen kemiallinen merkki on K?|Kaliumin
+Minkä alkuaineen kemiallinen merkki on Pb?|Lyijyn
+Minkä alkuaineen kemiallinen merkki on W?|Volframin
+Mikä on jaksollisen järjestelmän ensimmäinen alkuaine?|Vety
+Mikä metalli on huoneenlämmössä nestemäistä?|Elohopea
+
+Kuka venäläinen kehitti alkuaineiden jaksollisen järjestelmän?|Dmitri Mendelejev (1834–1907)
+Kuka kemisti sai kaksi Nobelia ja löysi radiumin?|Marie Curie (1867–1934)
+Minkä kotimaansa mukaan Marie Curie nimesi alkuaineen polonium?|Puolan
+Kuka suomalainen sai kemian Nobelin vuonna 1945?|A. I. Virtanen (1895–1973)
+Mistä keksinnöstä A. I. Virtanen tunnetaan karjanrehun säilönnässä?|AIV-rehusta
+Kuka suomalainen sai taloustieteen Nobelin vuonna 2016?|Bengt Holmström (s. 1949)
+Kuka esitti yleisen suhteellisuusteorian?|Albert Einstein (1879–1955)
+Mitä tarkoittaa c yhtälössä E = mc²?|Valon nopeutta
+Kuka muotoili painovoimalain vuonna 1687 julkaistussa teoksessaan?|Isaac Newton (1642–1727)
+Mikä hedelmä liittyy tarinaan Newtonin oivalluksesta?|Omena
+
+Mikä on SI-järjestelmän voiman yksikkö?|Newton
+Mikä on sähkövirran yksikkö?|Ampeeri
+Mikä on sähköjännitteen yksikkö?|Voltti
+Mikä on resistanssin yksikkö?|Ohmi
+Mikä on taajuuden yksikkö?|Hertsi
+Mikä on energian SI-yksikkö?|Joule
+Mikä on paineen SI-yksikkö?|Pascal
+Mikä on lämpötilan SI-yksikkö?|Kelvin
+Kuinka monta celsiusastetta on absoluuttinen nollapiste noin?|−273|−100;−196;−273;−459
+Kuinka monta karaattia on puhtaassa kullassa?|24
+
+Mikä on aurinkokunnan suurin planeetta?|Jupiter
+Mikä on aurinkokunnan pienin planeetta?|Merkurius
+Mikä planeetta on kuuluisa selvästi näkyvistä renkaistaan?|Saturnus
+Mikä planeetta tunnetaan punaisena planeettana?|Mars
+Minkä planeetan kuu on Europa?|Jupiterin
+Mikä on aurinkokunnan kuumin planeetta?|Venus
+Mikä on Auringosta kauimmainen planeetta?|Neptunus
+Mikä menetti planeetan aseman vuonna 2006?|Pluto
+Kuinka monta planeettaa aurinkokunnassa on?|Kahdeksan
+Kuinka monta minuuttia valolta kuluu noin Auringosta Maahan?|8|1;4;8;24
+
+Kuka oli ensimmäinen ihminen avaruudessa?|Juri Gagarin (1934–68)
+Kuka oli ensimmäinen nainen avaruudessa?|Valentina Tereškova (s. 1937)
+Kuka astui ensimmäisenä Kuun pinnalle?|Neil Armstrong (1930–2012)
+Minä vuonna ihminen laskeutui Kuuhun ensimmäisen kerran?|1969
+Kuka jäi Apollo 11:n komentomoduuliin kiertämään Kuuta?|Michael Collins (1930–2021)
+Mikä koira matkusti avaruuteen vuonna 1957?|Laika
+Mikä on vuonna 2021 laukaistun, Hubblea seuranneen avaruusteleskoopin nimi?|James Webb
+Mikä mönkijä laskeutui Marsiin vuonna 2021?|Perseverance
+Minkä galaksin osa aurinkokuntamme on?|Linnunradan
+Mikä on Linnunrataa lähin suuri galaksi?|Andromeda
+
+Kuka tähtitieteilijä esitti aurinkokeskisen mallin 1500-luvulla?|Nikolaus Kopernikus (1473–1543)
+Kuka löysi Jupiterin neljä suurta kuuta vuonna 1610?|Galileo Galilei (1564–1642)
+Mikä komeetta näkyy Maahan noin 76 vuoden välein?|Halleyn komeetta
+Mikä on Saturnuksen suurin kuu?|Titan
+Mikä on aurinkokunnan suurin kuu?|Ganymedes
+Mikä taivaankappale peittää Auringon auringonpimennyksessä?|Kuu
+Mikä on maan pinnalle asti päätyneen avaruuskiven nimitys?|Meteoriitti
+Mikä avaruuden kohde on niin tiheä, ettei edes valo pääse sieltä pois?|Musta aukko
+Mikä on maailmankaikkeuden syntyteorian nimi?|Alkuräjähdys
+Kuka brittifyysikko kirjoitti "Ajan lyhyen historian"?|Stephen Hawking (1942–2018)
+
+Mikä on piin likiarvo kahdella desimaalilla?|3,14
+Mikä on ympyrän halkaisijan puolikkaan nimi?|Säde
+Mikä on ainoa parillinen alkuluku?|2
+Mikä on luvun 144 neliöjuuri?|12
+Kuinka monta astetta on kolmion kulmien summa?|180
+Kuinka monta kulmaa on oktogonilla?|Kahdeksan
+Mikä on nimeltään kolmio, jonka kaikki sivut ovat yhtä pitkät?|Tasasivuinen kolmio
+Mitä lukua merkitsee roomalainen numero L?|50
+Mitä lukua merkitsee roomalainen numero D?|500
+Kuinka monta nollaa on miljardissa?|Yhdeksän
+
+Kenen lause koskee suorakulmaisen kolmion sivujen neliöitä?|Pythagoraan
+Mikä lukujono alkaa 0, 1, 1, 2, 3, 5, 8?|Fibonaccin lukujono
+Mikä on tietokoneen kaksikantaisen lukujärjestelmän nimi?|Binäärijärjestelmä
+Kuka antiikin tiedemies huudahti tarinan mukaan "Heureka!"?|Arkhimedes
+Kuka esitti evoluutioteorian teoksessa "Lajien synty"?|Charles Darwin (1809–82)
+Mikä oli Darwinin tutkimusmatkan laivan nimi?|HMS Beagle
+Minkä kasvin avulla Gregor Mendel tutki perinnöllisyyttä?|Herneen
+Ketkä kaksi tutkijaa julkaisivat DNA:n kaksoiskierteen rakenteen vuonna 1953?|James Watson ja Francis Crick
+Mikä oli maailman ensimmäinen aikuisesta solusta kloonattu nisäkäs?|Dolly-lammas
+Mitä neljää kirjainta käytetään DNA:n emäksistä?|A, T, C ja G
+
+Mikä soluelin tuottaa solun energiaa?|Mitokondrio
+Missä solun osassa on suurin osa DNA:sta?|Tumassa
+Kuka keksi röntgensäteet?|Wilhelm Conrad Röntgen (1845–1923)
+Kuka ranskalainen kehitti maidon kuumennuskäsittelyn, joka kantaa hänen nimeään?|Louis Pasteur (1822–95)
+Kuka ruotsalainen kehitti lajien kaksiosaiset tieteelliset nimet?|Carl von Linné (1707–78)
+Kenen mukaan lämpötila-asteikko, jossa vesi jäätyy 32 asteessa, on nimetty?|Fahrenheitin
+Mitä jäädytettyä kaasua kuivajää on?|Hiilidioksidia
+Mistä alkuaineesta timantti koostuu?|Hiilestä
+Mikä on pH-arvoltaan neutraali?|7
+Mikä kaasu saa ilmapallon nousemaan ja äänen kimeäksi?|Helium
+
+Mikä on ilokaasun kemiallinen nimi?|Dityppioksidi (typpioksiduuli)
+Mitkä hiukkaset muodostavat atomiytimen?|Protonit ja neutronit
+Minkä varauksen elektroni kantaa?|Negatiivisen
+Mikä on atomiytimen halkeamisen nimitys?|Fissio
+Mikä on aineen olomuodon muutos suoraan kiinteästä kaasuksi?|Sublimoituminen
+Mikä hiukkastutkimuskeskus sijaitsee Geneven lähellä?|CERN
+Mikä hiukkanen havaittiin CERNissä vuonna 2012?|Higgsin bosoni
+Mikä lämpöopillinen sana tarkoittaa epäjärjestystä?|Entropia
+Mitä tutkii ornitologi?|Lintuja
+Mitä tutkii seismologi?|Maanjäristyksiä

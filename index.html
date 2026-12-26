@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bezzerwizzer-lisäkysymykset</title>
+<meta name="description" content="2 000 uutta suomenkielistä tietovisakysymystä 20 kategoriassa.">
+<meta name="theme-color" content="#0b1a45">
+<link rel="icon" href="kuvake.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600&display=swap">
+<style>
+:root{--yo:#0b1a45;--sini:#1b3462;--syva:#10245a;--kortti:#f7f8fc;--reuna:#d5daea;--teksti:#22304f;--korostus:#dfe5f5}
+*{box-sizing:border-box}
+html{color-scheme:light}
+body{margin:0;min-height:100vh;min-height:100dvh;background:var(--yo);color:var(--teksti);font-family:"Fira Sans","Segoe UI",system-ui,sans-serif;
+ display:flex;flex-direction:column;align-items:center;justify-content:center;
+ padding:max(12px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(12px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+[hidden]{display:none!important}
+main{width:100%}
+.kortti{width:100%;margin:auto;background:var(--kortti);border-radius:10px;overflow:hidden;box-shadow:0 14px 40px #0006}
+.palkki{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;background:var(--sini);color:#fff;padding:0 16px;min-height:46px}
+.palkki h1,.palkki h2{grid-column:2;margin:0;font-size:1.05rem;font-weight:500;letter-spacing:.26em;margin-right:-.26em;text-transform:uppercase}
+.palkki span{justify-self:end;font-size:.85rem;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+#alku .kortti{max-width:900px}
+.ruudukko{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--reuna)}
+.ruudukko button{background:var(--kortti);border:0;padding:12px 3px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:clamp(88px,15.5dvh,132px)}
+.ruudukko svg{width:42px;height:42px;color:var(--sini)}
+.ruudukko b{font-weight:400;font-size:clamp(.66rem,2.95vw,.98rem);line-height:1.15;text-align:center}
+.ruudukko button:active{background:var(--sini);color:#fff}
+.ruudukko button:active svg{color:#fff}
+@media(hover:hover){.ruudukko button:hover{background:var(--sini);color:#fff}.ruudukko button:hover svg{color:#fff}}
+:focus-visible{outline:3px solid #e9b949;outline-offset:-3px}
+.pieni{color:#b9c4e4;font-size:.8rem;text-align:center;margin:12px 0 0}
+@media(min-width:700px){.ruudukko{grid-template-columns:repeat(5,1fr)}.ruudukko svg{width:54px;height:54px}}
+#peli .kortti{max-width:680px;display:flex;flex-direction:column;min-height:min(520px,calc(100dvh - 90px))}
+.sisus{flex:1;padding:24px clamp(18px,5vw,44px);display:flex;flex-direction:column;justify-content:center;gap:22px}
+.aihe{display:flex;align-items:center;gap:14px;font-size:1.1rem;font-weight:500;color:var(--sini)}
+.aihe svg{width:44px;height:44px;flex:none}
+#kysymys{margin:0;font-weight:400;font-size:clamp(1.3rem,4.6vw,1.75rem);line-height:1.32;text-wrap:pretty;overflow-wrap:break-word}
+#vaihdot{list-style:none;margin:0;padding:0;border-top:1px solid var(--reuna)}
+#vaihdot li{padding:11px 4px;border-bottom:1px solid var(--reuna);font-size:1.15rem}
+#vastaus{margin:0;font-size:clamp(1.5rem,5.4vw,2.1rem);font-weight:600;line-height:1.25;overflow-wrap:break-word}
+.napit{padding:0 clamp(18px,5vw,44px) 24px}
+.napit button{width:100%;min-height:54px;border-radius:8px;border:0;background:var(--sini);color:#fff;font-size:1.1rem;font-weight:500}
+.kaanto{background:var(--syva);color:#fff}
+.kaanto .palkki{background:#fff;color:var(--sini)}
+.kaanto .aihe{color:#fff}
+.kaanto #kysymys{font-size:1.1rem;color:#c9d3ef}
+.kaanto #vaihdot,.kaanto #vaihdot li{border-color:#ffffff2e}
+.kaanto #vaihdot li{color:#b9c4e4;font-size:1rem;padding:8px 4px}
+.kaanto #vaihdot li.oikein{color:#fff;font-weight:600}
+.kaanto .napit button{background:#fff;color:var(--sini)}
+#takaisin{display:block;margin:10px auto 0;background:none;border:0;color:#fff;min-height:46px;padding:0 20px;font-size:1rem;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#ffffff66}
+@media(prefers-reduced-motion:no-preference){.kortti.vaihtuu{animation:k .22s ease-out}@keyframes k{from{transform:rotateX(35deg);opacity:.4}}}
+</style>
+</head>
+<body>
+<main>
+<section id="alku">
+ <div class="kortti"><div class="palkki"><h1>Kategoriat</h1></div><div class="ruudukko" id="ruudukko"></div></div>
+ <p class="pieni">Epävirallinen lisäkysymyspakka, 2&nbsp;000 kysymystä</p>
+</section>
+<section id="peli" hidden>
+ <div class="kortti" id="kortti">
+  <div class="palkki"><h2 id="otsikko">Kysymys</h2><span id="numero"></span></div>
+  <div class="sisus">
+   <div class="aihe" id="aihe"></div>
+   <p id="kysymys"></p>
+   <ul id="vaihdot"></ul>
+   <p id="vastaus" aria-live="polite"></p>
+  </div>
+  <div class="napit"><button id="nappi">Näytä vastaus</button></div>
+ </div>
+ <button id="takaisin">Kaikki kategoriat</button>
+</section>
+</main>
+<script src="kysymykset.js"></script>
+<script>
+const F='fill="currentColor"',V='fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"';
+const KUVAT={
+arkkitehtuuri:`<g ${V} stroke-width="2.6"><path d="M2 34h44M14 13v27M34 13v27M2 31Q11 28 14 14Q24 38 34 14Q37 28 46 31"/><path stroke-width="1.8" d="M8 29v5M19 24v10M24 27v7M29 24v10M40 29v5"/></g>`,
+design:`<path ${V} stroke-width="3.4" d="M15 22V16a9 9 0 0 1 18 0v6"/><path ${F} d="M10 20h28l5 22H5z"/><path stroke="var(--kortti,#fff)" stroke-width="1.8" fill="none" d="M9 26q15 9 30 0"/><circle cx="24" cy="31" r="2.2" fill="var(--kortti,#fff)"/>`,
+elokuva:`<path ${F} fill-rule="evenodd" d="M5 21h38v23H5zM11 28v2.6h26V28zM11 35v2.6h26V35z"/><path ${F} d="M4 14l7-2 1 6-7 2zM14 11l7-2 1 6-7 2zM24 8l7-2 1 6-7 2zM34 5l7-2 1 6-7 2z"/>`,
+historia:`<path ${F} d="M10 3h28v5H10zM10 40h28v5H10z"/><path ${V} stroke-width="2.8" d="M14 8c0 9 7 11 7 16s-7 7-7 16M34 8c0 9-7 11-7 16s7 7 7 16"/><path ${F} d="M18 15h12c-1 4-4 5-6 8-2-3-5-4-6-8zM16 40c1-6 5-7 8-10 3 3 7 4 8 10z"/>`,
+ihminen:`<g ${V} stroke-width="3.6"><circle cx="18" cy="24" r="9"/><circle cx="28" cy="19" r="9"/><path d="M18 33v12M12 40h12M34.500 12.500L43 4M35 4h8v8"/></g>`,
+kieli:`<path ${F} d="M24 7c12 0 20 6 20 14.500S36 36 27 36c1 4 5 6 8 7-8 1-15-2-17-8C9 34 4 28.500 4 21.500 4 13 12 7 24 7z"/>`,
+kirjallisuus:`<path ${F} d="M12 4h27v31H13c-2 0-2 3 0 3h26v2H13c-2 0-2 2 0 2h26v2H13c-4 0-5-3-5-5V8c0-3 2-4 4-4z"/>`,
+liike:`<path ${V} stroke-width="5.500" stroke-linecap="butt" d="M39 11C27 2 14 9 14 24s13 22 25 13M5 20h25M5 28h23"/>`,
+luonto:`<g ${F}><ellipse cx="8" cy="23" rx="4.500" ry="6.500" transform="rotate(-20 8 23)"/><ellipse cx="18" cy="12" rx="5" ry="7.500"/><ellipse cx="30" cy="12" rx="5" ry="7.500"/><ellipse cx="40" cy="23" rx="4.500" ry="6.500" transform="rotate(20 40 23)"/><path d="M24 23c7 0 13 8 13 14s-6 7-13 6c-7 1-13 0-13-6s6-14 13-14z"/></g>`,
+maantieto:`<circle cx="22" cy="20" r="14" ${F}/><path ${V} stroke-width="2.600" d="M31 3a19 19 0 0 1-9 36M22 39v5M13 45h18"/>`,
+musiikki:`<path ${F} d="M15 8L42 3v31h-4V14l-19 4v22h-4z"/><ellipse cx="12" cy="39" rx="8" ry="6" ${F}/><ellipse cx="35" cy="34" rx="8" ry="6" ${F}/>`,
+perinteet:`<path ${F} d="M23 7v22l-5 12-8 4-4-5 6-6 4-12zM25 7v22l5 12 8 4 4-5-6-6-4-12z"/><path ${V} stroke-width="2.200" d="M4 9l8 4M2 18h8M4 27l6-2M44 9l-8 4M46 18h-8M44 27l-6-2"/>`,
+politiikka:`<path ${V} stroke-width="2.400" d="M10 9h28v30H10z"/><path ${V} stroke-width="8" stroke-linecap="butt" d="M7 7l34 35M41 6L8 42"/>`,
+ruoka:`<path ${F} fill-rule="evenodd" d="M12 3h24c4 13 0 23-10 25v14h8v3H14v-3h8V28C12 26 8 16 12 3zM14.500 6c-.8 3-1 5-.8 7h20.600c.2-2 0-4-.8-7z"/>`,
+taide:`<path ${F} fill-rule="evenodd" d="M25 14c11 0 19 6 19 15s-7 15-15 15C16 44 6 36 6 26c0-5 4-6 8-5 4 0 5-7 11-7zM32 21a3.500 3.500 0 1 0 .1 0z"/><path ${V} stroke-width="3" d="M3 34l12-9M27 14c-1-4 1-7 5-10"/>`,
+tekniikka:`<path ${V} stroke-width="5.500" d="M24 4v19M14 11a17 17 0 1 0 20 0"/>`,
+televisio:`<path ${F} fill-rule="evenodd" d="M3 15h42v28H3zM8 20v18h25V20z"/><path ${V} stroke-width="2.600" d="M17 4l7 10 7-10"/>`,
+tiede:`<path ${V} stroke-width="2.800" d="M17 4h14M20 4v13L8 39c-1 3 0 5 3 5h26c3 0 4-2 3-5L28 17V4"/><path ${F} fill-rule="evenodd" d="M15 28h18l6 11c1 2 0 4-2 4H11c-2 0-3-2-2-4zM19 33a2 2 0 1 0 .1 0zM27 35a2.500 2.500 0 1 0 .1 0z"/>`,
+urheilu:`<circle cx="24" cy="24" r="20" ${V} stroke-width="2.800"/><path ${F} d="M24 15l8.500 6.200-3.200 10H18.700l-3.200-10zM24 4l7 3-7 5-7-5zM43 20l1 8-6-4 2-8zM5 20l-1 8 6-4-2-8zM35 40l-8 3 1-7 7-2zM13 40l8 3-1-7-7-2z"/><path ${V} stroke-width="2" d="M24 12v4M32 21l6-3M29 31l5 5M19 31l-5 5M16 21l-6-3"/>`,
+yhteiskunta:`<g ${F}><circle cx="11" cy="9" r="5"/><circle cx="24" cy="7" r="5"/><circle cx="37" cy="9" r="5"/><path fill-rule="evenodd" d="M4 44V21c0-4 3-5 7-5 3 0 5-2 13-2s10 2 13 2c4 0 7 1 7 5v23h-5c0-6-1-9-5-10a5 5 0 1 0-6 0c-2 0-3 1-4 3-1-2-2-3-4-3a5 5 0 1 0-6 0c-4 1-5 4-5 10z"/></g>`};
+const $=i=>document.getElementById(i),kuva=k=>`<svg viewBox="0 0 48 48" aria-hidden="true">${KUVAT[k]}</svg>`;
+const AVAIN='visa-pakat-1';let pakat={};
+try{pakat=JSON.parse(localStorage.getItem(AVAIN))||{}}catch{}
+const sekoita=a=>{for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let nyt=null,auki=false;
+// Jokainen kategoria on sekoitettu pakka: sama kysymys toistuu vasta, kun kaikki on käyty läpi.
+function nosta(id){
+ const n=KATEGORIAT[id].k.length;let p=pakat[id];
+ if(!p||!p.length||p.some(i=>i>=n))p=pakat[id]=sekoita([...Array(n).keys()]);
+ const i=p.pop();try{localStorage.setItem(AVAIN,JSON.stringify(pakat))}catch{}
+ return{i,nro:n-p.length,n};
+}
+function elavoita(){const k=$('kortti');k.classList.remove('vaihtuu');void k.offsetWidth;k.classList.add('vaihtuu')}
+function uusi(id){
+ const v=nosta(id),kat=KATEGORIAT[id],[k,a,o]=kat.k[v.i];nyt={id,a};auki=false;
+ $('kortti').classList.remove('kaanto');$('otsikko').textContent='Kysymys';$('numero').textContent=v.nro+'/'+v.n;
+ $('aihe').innerHTML=kuva(id);$('aihe').append(kat.n);$('kysymys').textContent=k;$('vastaus').textContent='';$('vastaus').hidden=true;
+ $('vaihdot').hidden=!o;$('vaihdot').replaceChildren(...(o?(o.some(x=>/\d/.test(x))?o:sekoita([...o])):[]).map(x=>{const l=document.createElement('li');l.textContent=x;return l}));
+ $('nappi').textContent='Näytä vastaus';elavoita();
+}
+function paljasta(){
+ auki=true;$('kortti').classList.add('kaanto');$('otsikko').textContent='Vastaus';$('vastaus').hidden=false;$('vastaus').textContent=nyt.a;
+ for(const l of $('vaihdot').children)l.classList.toggle('oikein',l.textContent===nyt.a||nyt.a.startsWith(l.textContent+' ('));
+ $('nappi').textContent='Seuraava kysymys';elavoita();
+}
+function reitti(){const id=location.hash.slice(1),on=Object.hasOwn(KATEGORIAT,id);$('alku').hidden=on;$('peli').hidden=!on;if(on)uusi(id);scrollTo(0,0)}
+for(const id in KATEGORIAT){const b=document.createElement('button');b.innerHTML=kuva(id)+'<b></b>';b.lastChild.textContent=KATEGORIAT[id].n;b.onclick=()=>location.hash=id;$('ruudukko').append(b)}
+$('nappi').onclick=()=>auki?uusi(nyt.id):paljasta();
+$('takaisin').onclick=()=>{location.hash=''};
+addEventListener('hashchange',reitti);reitti();
+</script>
+</body>
+</html>

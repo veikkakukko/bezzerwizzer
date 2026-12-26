@@ -1,0 +1,109 @@
+Mikä on maailman puhutuin äidinkieli?|Mandariinikiina
+Kuinka monta sijamuotoa suomen kielessä perinteisesti lasketaan olevan?|15|10;12;15;20
+Mihin kielikuntaan suomi kuuluu?|Uralilaiseen
+Mikä seuraavista kielistä ei ole suomen sukukieli?|Latvia|Viro;Unkari;Latvia;Mari
+Kuka tunnetaan suomen kirjakielen isänä?|Mikael Agricola
+Mikä oli ensimmäinen suomenkielinen painettu kirja?|Abckiria (Agricolan aapinen)
+Mikä suomen aakkosten kirjain tunnetaan nimellä "ruotsalainen o"?|Å
+Miksi kutsutaan sanaa, joka on sama luettuna molempiin suuntiin?|Palindromiksi
+Mitä kieltä puhutaan Brasiliassa?|Portugalia
+Mitkä ovat Suomen kansalliskielet?|Suomi ja ruotsi
+
+Kuinka monta saamelaiskieltä Suomessa puhutaan?|Kolme (pohjoissaame, inarinsaame ja koltansaame)
+Mikä kansainvälinen suunnittelukieli julkaistiin vuonna 1887?|Esperanto
+Kuka loi esperanton?|L. L. Zamenhof (1859–1917)
+Mitkä aakkoset ovat käytössä Bulgariassa?|Kyrilliset
+Mikä on kreikkalaisten aakkosten ensimmäinen kirjain?|Alfa
+Mikä on kreikkalaisten aakkosten viimeinen kirjain?|Omega
+Mikä on sana "kiitos" japaniksi?|Arigato
+Mitä tarkoittaa ranskan "merci"?|Kiitosta
+Mitä kieltä on tervehdys "aloha"?|Havaijia
+Minkä kielen sana on "hygge"?|Tanskan
+
+Mitä tarkoittaa saksan sana "Schadenfreude"?|Vahingoniloa
+Mitä latinan lause "carpe diem" tarkoittaa?|Tartu hetkeen
+Mitä latinan lause "cogito, ergo sum" tarkoittaa?|Ajattelen, siis olen
+Mitä tarkoittaa lyhenne "etc." eli et cetera?|Ja niin edelleen (ynnä muuta)
+Mitä kirjelyhenne P.S. tarkoittaa latinaksi?|Post scriptum (jälkikirjoitus)
+Mistä latinan sanoista tulee vuorokaudenajan lyhenne a.m.?|Ante meridiem
+Mistä sanoista tulee kutsukorteissa esiintyvä lyhenne RSVP?|Répondez s'il vous plaît
+Mitä suomen lyhenne "yms." tarkoittaa?|Ynnä muuta sellaista
+Mitä lyhenne "eaa." tarkoittaa?|Ennen ajanlaskun alkua
+Mitä tarkoittaa tekstiviesteistä tuttu lyhenne LOL?|Laughing out loud (ääneen nauraminen)
+
+Mitä sanaluokkaa on sana "nopeasti"?|Adverbi
+Mitä sanaluokkaa on sana "vihreä"?|Adjektiivi
+Mikä sanaluokka ilmaisee lukumäärää?|Numeraali
+Mitä sijamuotoa on sana "talotta"?|Abessiivia
+Mitä sijamuotoa on sana "talosta"?|Elatiivia
+Mitä sijamuotoa on sana "opettajana"?|Essiiviä
+Mitä sijamuotoa on sana "lapseksi"?|Translatiivia
+Mitä sijamuotoa on sana "pöydälle"?|Allatiivia
+Miten "vesi" taipuu yksikön partitiivissa?|Vettä
+Miten "Tampere" taipuu, kun ollaan kaupungissa?|Tampereella
+
+Mikä on adjektiivin "hyvä" superlatiivi?|Paras
+Mitä aikamuotoa on verbi lauseessa "olen syönyt"?|Perfektiä
+Mitä tapaluokkaa on verbi lauseessa "hän söisi"?|Konditionaalia
+Mitä tapaluokkaa on verbimuoto "lienee"?|Potentiaalia
+Miten verbi "juosta" taipuu yksikön ensimmäisessä persoonassa preesensissä?|Juoksen
+Miksi kutsutaan vokaaliyhdistelmää kuten "ie" tai "uo" samassa tavussa?|Diftongiksi
+Mikä seuraavista kirjoitetaan yhdyssanana?|Ruotsinlaiva|Ennen kaikkea;Ruotsinlaiva;Toisin sanoen;Sitä paitsi
+Mikä välimerkki kirjoitetaan luettelon edelle johtolauseen jälkeen?|Kaksoispiste
+Mikä on nimeltään merkki "&"?|Et-merkki
+Mikä on @-merkin lempinimi suomen puhekielessä?|Miukumauku (kissanhäntä)
+
+Mitä ilmaus "heittää lusikka nurkkaan" tarkoittaa?|Kuolemista
+Mitä tarkoittaa "ostaa sika säkissä"?|Ostaa jotain tarkastamatta sitä ensin
+Mitä eläimiä sataa englanninkielisessä kaatosadetta kuvaavassa sanonnassa?|Kissoja ja koiria
+Mikä eläin nostetaan pöydälle, kun vaikea asia otetaan puheeksi?|Kissa
+Miten jatkuu sananlasku "Ei oppi..."?|Ojaan kaada
+Miten jatkuu sananlasku "Ei kysyvä tieltä..."?|Eksy
+Miten jatkuu sananlasku "Aamun torkku..."?|Illan virkku
+Miten jatkuu sananlasku "Oma apu..."?|Paras apu
+Miten jatkuu sananlasku "Hätä ei lue..."?|Lakia
+Miten jatkuu sananlasku "Ei nimi miestä pahenna..."?|Jos ei mies nimeä
+
+Mitä Stadin slangin sana "skidi" tarkoittaa?|Pientä tai lasta
+Mitä Stadin slangin sana "dallata" tarkoittaa?|Kävellä
+Mitä Stadin slangin sana "fillari" tarkoittaa?|Polkupyörää
+Mitä Stadin slangin sana "kundi" tarkoittaa?|Poikaa tai miestä
+Mitä Stadin slangin sana "bisse" tarkoittaa?|Olutta
+Minkä kaupungin murteella kirjailija Hj. Nortamo kirjoitti?|Rauman
+Mitkä persoonapronominit "mie" ja "sie" ovat yleiskielellä?|Minä ja sinä
+Mitä savolaismurteen sana "kahtoo" tarkoittaa?|Katsoa
+Mitä pohjalainen tarkoittaa sanalla "flikka"?|Tyttöä
+Millä sanalla Itä-Suomessa kutsutaan saunavihtaa?|Vasta
+
+Mikä sana lainattiin suomesta englantiin ja tarkoittaa löylyhuonetta?|Sauna
+Mistä kielestä sana "robotti" on peräisin?|Tšekistä
+Mistä kielestä sana "tsunami" on peräisin?|Japanista
+Mistä kielestä sana "slalom" on peräisin?|Norjasta
+Mistä kielestä sana "algebra" on peräisin?|Arabiasta
+Mistä kielestä sana "karaoke" on peräisin?|Japanista
+Mistä kielestä sana "geysir" on peräisin?|Islannista
+Mistä kielestä sana "ombudsman" on lainattu englantiin?|Ruotsista
+Mistä kielestä sana "safari" on levinnyt muihin kieliin?|Swahilista
+Mistä kielestä sana "kindergarten" on lainattu englantiin?|Saksasta
+
+Mitä tarkoittaa sana "omnivori"?|Kaikkiruokaista
+Mikä on kreikkalaisperäinen sana ihmisvihaajalle?|Misantrooppi
+Mitä harrastaa filatelisti?|Postimerkkeilyä
+Mitä kerää numismaatikko?|Rahoja ja mitaleja
+Mitä tarkoittaa polyglotti?|Montaa kieltä osaavaa
+Mitä tarkoittaa etymologia?|Sanojen alkuperää tutkivaa oppia
+Mikä on sanan "optimisti" vastakohta?|Pessimisti
+Mikä sana on sanan "teoria" vastakohta?|Käytäntö (praktiikka)
+Mitä kreikkalaisperäinen etuliite "poly-" tarkoittaa?|Monta (moni-)
+Mitä latinan "homo sapiens" tarkoittaa?|Viisasta (ajattelevaa) ihmistä
+
+Mitä kieltä Andorrassa puhutaan virallisesti?|Katalaania
+Mikä on Israelin virallinen kieli?|Heprea
+Mikä on Iranin virallinen kieli?|Persia (farsi)
+Mikä on Sveitsin puhutuin kieli?|Saksa
+Mikä on Sveitsin virallisista kielistä vähiten puhuttu?|Retoromaani
+Minkä kielen omakielinen nimi on "euskara"?|Baskin
+Mitä siirtolaisten hollannista kehittynyttä kieltä puhutaan Etelä-Afrikassa?|Afrikaansia
+Mitä kieltä kirjoitetaan hangul-merkeillä?|Koreaa
+Mikä pistekirjoitus on tarkoitettu näkövammaisille?|Braille
+Mikä aakkosmerkkien kansainvälinen koodisana vastaa kirjainta F?|Foxtrot

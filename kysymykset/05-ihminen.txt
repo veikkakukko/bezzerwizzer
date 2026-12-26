@@ -1,0 +1,109 @@
+Mikä on ihmisen suurin elin?|Iho
+Kuinka monta luuta aikuisella ihmisellä on?|206|106;206;306;406
+Mikä on ihmisen pisin luu?|Reisiluu
+Missä sijaitsee ihmisen pienin luu, jalustin?|Korvassa (välikorvassa)
+Kuinka monta hammasta aikuisella on viisaudenhampaat mukaan lukien?|32
+Kuinka monta maitohammasta lapsella on?|20|16;20;24;28
+Mikä on ihmiskehon kovin aine?|Hammaskiille
+Mikä on lääketieteellinen nimi alveoleille?|Keuhkorakkulat
+Mikä elin tuottaa insuliinia?|Haima
+Mikä elin tuottaa sappinestettä?|Maksa
+
+Minkä vitamiinin puutos aiheuttaa keripukkia?|C-vitamiinin
+Mitä vitamiinia iho tuottaa auringonvalossa?|D-vitamiinia
+Minkä vitamiinin puutos voi aiheuttaa hämäräsokeutta?|A-vitamiinin
+Mikä vitamiini on tärkeä veren hyytymiselle?|K-vitamiini
+Minkä alkuaineen puute aiheuttaa yleisimmin anemiaa?|Raudan
+Mikä punasolujen proteiini kuljettaa happea?|Hemoglobiini
+Mitkä verisolut puolustavat elimistöä taudinaiheuttajilta?|Valkosolut
+Mikä veriryhmä sopii punasoluina hätätilanteessa lähes kaikille?|O− (O negatiivinen)
+Mikä on ABO-järjestelmän harvinaisin veriryhmä Suomessa?|AB|A;B;AB;O
+Kuinka monta kammiota ja eteistä ihmisen sydämessä on yhteensä?|Neljä
+
+Mikä on elimistön suurin valtimo?|Aortta
+Miksi kutsutaan verisuonia, jotka vievät verta sydämestä muualle elimistöön?|Valtimoiksi
+Mikä on nimeltään verenpaineen kahdesta lukemasta suurempi?|Yläpaine (systolinen paine)
+Mitä mitataan elohopeamillimetreinä?|Verenpainetta
+Mikä lihas on tärkein sisäänhengityksessä?|Pallea
+Kuinka monta kromosomia ihmisen tavallisessa solussa on?|46
+Mitkä sukupuolikromosomit miehellä tyypillisesti on?|XY
+Mikä oireyhtymä johtuu ylimääräisestä 21. kromosomista?|Downin oireyhtymä
+Kuinka monta paria kylkiluita ihmisellä tavallisesti on?|12|10;12;14;16
+Kuinka monta kaulanikamaa ihmisellä on?|Seitsemän
+
+Mikä on kansankielinen nimitys kilpiruston kohoumalle, joka näkyy usein miehen kaulassa?|Aataminomena
+Mikä jänne yhdistää pohjelihaksen kantaluuhun?|Akillesjänne
+Mikä on lääketieteellinen nimi polvilumpiolle?|Patella
+Minkä luun latinankielinen nimi on clavicula?|Solisluun
+Mikä on käsivarren yläosan kaksipäinen lihas?|Hauis (hauislihas)
+Mikä on ihmisen suurin lihas?|Iso pakaralihas
+Missä ruumiinosassa on nivelkierukka?|Polvessa
+Mitä murtuu, kun ihminen saa "nyrkkeilijänmurtuman"?|Kämmenluu
+Mikä jalkaterän vaiva tarkoittaa jalkaholvin madaltumista?|Lattajalka
+Mikä on nimeltään jalkavaiva, jossa isovarvas kääntyy muita varpaita kohti?|Vaivaisenluu
+
+Mikä silmän osa säätelee silmään pääsevän valon määrää?|Iiris (värikalvo)
+Mitkä silmän solut aistivat värejä?|Tappisolut
+Mikä silmäsairaus samentaa mykiön?|Harmaakaihi
+Mikä silmäsairaus liittyy usein kohonneeseen silmänpaineeseen ja vaurioittaa näköhermoa?|Glaukooma (silmänpainetauti)
+Miksi kutsutaan taittovikaa, jossa kauas näkeminen on epätarkkaa?|Likinäköisyydeksi (myopia)
+Missä korvan osassa ovat vasara, alasin ja jalustin?|Välikorvassa
+Mikä aisti sijaitsee sisäkorvassa kuulon lisäksi?|Tasapainoaisti
+Mikä on tinnitus?|Korvien soiminen
+Mikä on viides perusmaku makean, suolaisen, happaman ja karvaan lisäksi?|Umami
+Mikä on hajuaistin puuttumisen lääketieteellinen nimi?|Anosmia
+
+Kuka brittilääkäri kehitti isorokkorokotteen vuonna 1796?|Edward Jenner (1749–1823)
+Kuka löysi penisilliinin vuonna 1928?|Alexander Fleming (1881–1955)
+Kuka eteläafrikkalainen kirurgi teki ensimmäisen ihmisen sydämensiirron vuonna 1967?|Christiaan Barnard (1922–2001)
+Kuka tunnetaan psykoanalyysin isänä?|Sigmund Freud (1856–1939)
+Kuka kehitti persoonallisuustyyppien käsitteet introvertti ja ekstrovertti?|Carl Gustav Jung (1875–1961)
+Kuka venäläinen fysiologi tutki koirien ehdollistumista?|Ivan Pavlov (1849–1936)
+Kuka brittiläinen sairaanhoitaja tunnettiin Krimin sodassa "lamppua kantavana naisena"?|Florence Nightingale (1820–1910)
+Kuka suomalainen lastenlääkäri tunnetaan lastenneuvolajärjestelmän perustajana?|Arvo Ylppö (1887–1992)
+Minkä antiikin lääkärin nimeä kantaa lääkärinvala?|Hippokrateen
+Kuka psykologi esitti tarvehierarkian, jota kuvataan usein pyramidina?|Abraham Maslow (1908–70)
+
+Mitä pelkää araknofobiasta kärsivä?|Hämähäkkejä
+Mitä klaustrofobiasta kärsivä pelkää?|Suljettuja tiloja
+Mikä on korkean paikan kammon vierasperäinen nimi?|Akrofobia
+Mikä on unettomuuden lääketieteellinen nimi?|Insomnia
+Missä unen vaiheessa näemme eniten vilkkaita unia?|REM-unessa (vilkeunessa)
+Mitä hormonia elimistö erittää pimeässä säädelläkseen unirytmiä?|Melatoniinia
+Mikä hormoni valmistelee kehoa "taistele tai pakene" -reaktioon?|Adrenaliini
+Mitä hormonia kutsutaan arkikielessä rakkaus- tai kiintymyshormoniksi?|Oksitosiinia
+Mitä lisämunuaisten tuottamaa hormonia kutsutaan stressihormoniksi?|Kortisolia
+Mikä on naisen tärkein sukupuolihormoni progesteronin ohella?|Estrogeeni
+
+Kuinka monta viikkoa täysiaikainen raskaus kestää laskennallisesti?|40
+Miksi kutsutaan synnytystä, jossa lapsi autetaan maailmaan vatsanpeitteiden läpi leikkaamalla?|Keisarileikkaukseksi (sektioksi)
+Kuka hoitaa ammatikseen synnytyksiä?|Kätilö
+Mikä elin välittää ravintoa äidiltä sikiölle?|Istukka
+Mitä pisteitä vastasyntynyt saa voinnistaan heti syntymänsä jälkeen?|Apgarin pisteitä
+Mikä oppiala tutkii vanhenemista?|Gerontologia
+Mihin elimeen nefrologi on erikoistunut?|Munuaisiin
+Minkä sairauksien hoitoon onkologi on erikoistunut?|Syöpien
+Mitä lääketieteen alaa edustaa ihotautilääkäri?|Dermatologiaa
+Mitä hoitaa pediatri?|Lapsia
+
+Mikä tauti vaikuttaa muistiin ja on nimetty saksalaislääkäri Aloisin mukaan?|Alzheimerin tauti
+Mikä neurologinen sairaus aiheuttaa lepovapinaa ja johtuu dopamiinia tuottavien solujen tuhoutumisesta?|Parkinsonin tauti
+Minkä sairauden hoidossa mitataan "pitkää sokeria"?|Diabeteksen
+Mitä keliaakikko ei voi syödä?|Gluteenia
+Mitä sokeria laktoosi-intolerantin on vaikea pilkkoa?|Maitosokeria (laktoosia)
+Mikä nivelsairaus on "kuninkaiden tauti", jossa virtsahappo kiteytyy niveliin?|Kihti
+Mikä bakteeri aiheuttaa usein mahahaavan?|Helikobakteeri (Helicobacter pylori)
+Minkä niminen virustauti aiheuttaa rakkuloita ja voi myöhemmin puhjeta vyöruusuna?|Vesirokko
+Mikä hyönteinen levittää malariaa?|Hyttynen (horkkasääski)
+Mikä myyrän levittämä virustauti on Suomessa yleinen?|Myyräkuume
+
+Mistä kehon osasta kuume mitataan rektaalisesti?|Peräsuolesta
+Kuinka suuri osuus aikuisen ihmisen painosta on suunnilleen vettä?|60 prosenttia|20 prosenttia;40 prosenttia;60 prosenttia;80 prosenttia
+Mikä on suoliston pisin osa?|Ohutsuoli
+Mikä suolen osa poistetaan, kun potilaalla on appendisiitti?|Umpilisäke
+Mikä elin suodattaa verestä kuona-aineita ja tuottaa virtsaa?|Munuaiset
+Mikä pigmentti antaa iholle ja hiuksille väriä?|Melaniini
+Mikä on ihmisen ihon uloin kerros?|Orvaskesi (epidermis)
+Mistä sanoista tulee painoindeksin lyhenne BMI?|Body mass index
+Mikä aivojen osa vastaa ennen kaikkea tasapainosta ja liikkeiden koordinaatiosta?|Pikkuaivot
+Mitä ensiapuotetta käytetään, kun ruoanpala on tukkinut toisen hengitystiet?|Heimlichin otetta

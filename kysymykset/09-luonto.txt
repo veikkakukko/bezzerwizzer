@@ -1,0 +1,109 @@
+Mikä on Suomen kansallislintu?|Laulujoutsen
+Mikä on Suomen kansalliseläin?|Karhu
+Mikä on Suomen kansalliskukka?|Kielo
+Mikä on Suomen kansallispuu?|Rauduskoivu
+Mikä on Suomen kansalliskala?|Ahven
+Mikä on Suomen kansalliskivi?|Graniitti
+Mikä on Suomen kansallishyönteinen?|Seitsenpistepirkko
+Mikä on maailman suurin eläin?|Sinivalas
+Mikä on maailman suurin maaeläin?|Savanninorsu (afrikannorsu)
+Mikä on maailman nopein maaeläin?|Gepardi
+
+Mikä lintu on nopein syöksylennossa?|Muuttohaukka
+Mikä on maailman suurin lintu?|Strutsi
+Mikä lintu osaa lentää taaksepäin?|Kolibri
+Mikä on maailman korkein eläin?|Kirahvi
+Mikä on maailman suurin kissaeläin?|Tiikeri
+Mikä on Suomen ainoa luonnonvarainen kissaeläin?|Ilves
+Mikä on maailman suurin kala?|Valashai
+Mikä on maailman suurin lisko?|Komodonvaraani
+Mikä on maailman suurin jyrsijä?|Vesisika (kapybara)
+Mikä on Suomen suurin jyrsijä?|Majava
+
+Mikä hirvieläin tuotiin Suomeen Minnesotasta 1930-luvulla?|Valkohäntäkauris (valkohäntäpeura)
+Mikä on Suomessa elävä erittäin uhanalainen järvihylje?|Saimaannorppa
+Mikä on Suomen ainoa myrkkykäärme?|Kyy
+Millä käärmeellä on keltaiset niskatäplät?|Rantakäärmeellä
+Mikä suomalainen matelija näyttää käärmeeltä mutta on lisko?|Vaskitsa
+Mikä on Suomen runsain pesimälintu Lappia lukuun ottamatta?|Peippo|Peippo;Harakka;Talitiainen;Varpunen
+Mikä lintu munii munansa muiden lintujen pesiin?|Käki
+Mikä on Suomen suurin petolintu?|Merikotka
+Mikä on Suomen suurin pöllö?|Huuhkaja
+Mikä on Suomen suurin tikka, joka on lähes kokonaan musta?|Palokärki
+
+Minkä metsäkanalinnun naaras on koppelo?|Metson
+Minkä eläimen uros on Suomen metsissä sonni ja naaras lehmä?|Hirven
+Mikä on karhun talviunen viettopaikan nimitys?|Pesä (talvipesä)
+Mikä on hevosen poikasen nimitys?|Varsa
+Mikä on lampaan poikasen nimitys?|Karitsa
+Mikä on urospuolisen sian nimitys?|Karju
+Mikä on naaraspuolisen sian nimitys?|Emakko
+Mikä on hylkeen poikasen nimitys?|Kuutti
+Mikä on poron poikasen nimitys?|Vasa
+Mikä on hevosen ja aasin risteytys, jonka emä on hevonen?|Muuli
+
+Kuinka monta jalkaa hämähäkillä on?|Kahdeksan
+Kuinka monta jalkaa hyönteisellä on?|Kuusi
+Kuinka monta sydäntä mustekalalla on?|Kolme
+Kuinka monta mahaa eli mahalaukun osastoa lehmällä on?|Neljä
+Kuinka monta kyttyrää dromedaarilla on?|Yksi
+Missä maanosassa kaksikyttyräinen kameli elää luonnostaan?|Aasiassa
+Mitä koala syö pääasiassa?|Eukalyptuksen lehtiä
+Mitä isopanda syö pääasiassa?|Bambua
+Mikä nisäkäs osaa oikeasti lentää?|Lepakko
+Mikä Australiassa elävä nisäkäs munii ja tunnetaan ankkamaisesta nokastaan?|Vesinokkaeläin
+
+Mikä valas on tunnettu pitkästä, kierteisestä syöksyhampaastaan?|Sarvivalas
+Mitä valaslajia Willy on elokuvassa "Free Willy"?|Miekkavalas
+Millä mantereella elävät keisaripingviinit?|Etelämantereella
+Millä mantereella jaguaari elää luonnonvaraisena?|Amerikassa (Etelä- ja Väli-Amerikassa)
+Mistä maanosasta kalkkuna on kotoisin?|Pohjois-Amerikasta
+Miksi kutsutaan mehiläisyhdyskunnan koirasta?|Kuhnuriksi
+Mikä on mehiläisyhdyskunnan lisääntymisestä vastaavan naaraan nimitys?|Kuningatar (emo)
+Mikä on perhosen toukan ja aikuisen välinen vaihe?|Kotelo
+Mikä päiväperhonen lentää varhain keväällä kirkkaankeltaisena?|Sitruunaperhonen
+Mikä on sammakon toukkavaihe?|Nuijapää
+
+Mikä on Suomen metsien yleisin puulaji?|Mänty|Kuusi;Mänty;Koivu;Haapa
+Mikä havupuu pudottaa neulasensa talveksi?|Lehtikuusi
+Minkä puun siemeniä kutsutaan terhoiksi?|Tammen
+Minkä puun marjasadosta ennustetaan kansanperinteessä talven lumisuutta?|Pihlajan
+Minkä puun lehdet havisevat herkästi pienessäkin tuulessa?|Haavan
+Mikä on maailman korkein puulaji?|Rannikkopunapuu (punapuu)
+Mihin kasvin osaan yhteyttäminen pääasiassa sijoittuu?|Lehtiin
+Mikä vihreä aine mahdollistaa yhteyttämisen?|Lehtivihreä (klorofylli)
+Mitä kaasua kasvit ottavat ilmasta yhteyttäessään?|Hiilidioksidia
+Mitä kaasua yhteyttämisessä vapautuu?|Happea
+
+Mikä suomalainen marja tunnetaan nimellä "Lapin kulta"?|Lakka (hilla)
+Mikä marja on Suomen metsissä punainen, kirpeä ja kasvaa ainavihreässä varvussa?|Puolukka
+Mikä kevätkukka tunnetaan myös nimellä Hepatica nobilis?|Sinivuokko
+Mikä keltainen kevätkukka ilmestyy pientareille ensimmäisten joukossa?|Leskenlehti
+Millä kasvilla on harmaat siemenhaituvat, joihin lapset puhaltavat?|Voikukalla
+Mikä valkoinen sieni on Suomen myrkyllisimpiä?|Valkokärpässieni
+Mikä myrkyllinen sieni on punainen ja valkotäpläinen?|Punakärpässieni
+Mikä keltainen ruokasieni on latinaksi Cantharellus cibarius?|Keltavahvero (kantarelli)
+Mikä kevätsieni on raakana tappavan myrkyllinen, mutta oikein käsiteltynä herkku?|Korvasieni
+Mikä Suomessa kasvava lihansyöjäkasvi pyydystää hyönteisiä tahmeilla karvoillaan?|Kihokki
+
+Minkä haitallisen vieraslajin kasvineste aiheuttaa iholle palovammoja auringonvalossa?|Jättiputken
+Mikä pesukarhua muistuttava koiraeläin on Suomessa haitallinen vieraslaji?|Supikoira
+Minkä näätäeläimen turkki on talvella valkoinen, mutta hännänpää musta?|Kärpän
+Mikä Suomen suurin näätäeläin on kansan suussa ahneuden vertauskuva?|Ahma
+Mikä yöeläin käpertyy piikkipalloksi?|Siili
+Mikä suurikokoinen kala kutee joissa ja vaeltaa mereen?|Lohi
+Mikä petokala tunnetaan litteästä kuonostaan ja terävistä hampaistaan?|Hauki
+Mikä pitkä, käärmemäinen kala vaeltaa Sargassomerelle kutemaan?|Ankerias
+Mikä on Itämeressä elävän sillin suomenkielinen nimi?|Silakka
+Mikä nilviäinen tuottaa helmiä?|Simpukka (osteri)
+
+Mikä pilvityyppi tuo ukkosen?|Cumulonimbus (kuuropilvi)
+Mikä on pilvien kerrospilveä tarkoittava latinankielinen nimi?|Stratus
+Mikä taivaanilmiö syntyy aurinkotuulen osuessa ilmakehään?|Revontulet
+Kuinka monta väriä sateenkaaressa perinteisesti lasketaan olevan?|Seitsemän
+Mikä mineraali on kovin Mohsin asteikolla?|Timantti
+Mikä mineraali on Mohsin asteikon pehmein?|Talkki
+Mikä kivettynyt pihka tunnetaan Itämeren kultana?|Meripihka
+Mitä mittaa Richterin asteikko?|Maanjäristyksen voimakkuutta
+Mitä mitataan boforeina?|Tuulen voimakkuutta
+Mikä on maapallon ilmakehän yleisin kaasu?|Typpi

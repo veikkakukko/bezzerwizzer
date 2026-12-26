@@ -1,0 +1,109 @@
+Kuinka monta maakuntaa Suomessa on?|19|15;17;19;21
+Minkä nimisen viraston hoidossa ovat Suomen sosiaaliturvan etuudet, kuten lapsilisä ja opintotuki?|Kelan
+Mistä sanoista tulee lyhenne Kela?|Kansaneläkelaitos
+Mistä sanoista tulee lyhenne THL?|Terveyden ja hyvinvoinnin laitos
+Mistä sanoista tulee lyhenne WHO?|World Health Organization (Maailman terveysjärjestö)
+Mistä sanoista tulee lyhenne WTO?|World Trade Organization (Maailman kauppajärjestö)
+Mistä sanoista tulee lyhenne NATO?|North Atlantic Treaty Organization
+Mistä sanoista tulee lyhenne Etyj?|Euroopan turvallisuus- ja yhteistyöjärjestö
+Mistä sanoista tulee lyhenne Unicef alun perin?|United Nations International Children's Emergency Fund
+Mitä järjestöä tarkoittaa lyhenne SPR?|Suomen Punaista Ristiä
+
+Kuka sveitsiläinen perusti Punaisen Ristin?|Henri Dunant (1828–1910)
+Mikä järjestö käyttää tunnuksenaan piikkilangan ympäröimää kynttilää?|Amnesty International
+Mikä eläin on WWF:n tunnus?|Panda
+Mikä ympäristöjärjestö menetti Rainbow Warrior -aluksensa vuonna 1985?|Greenpeace
+Kuka perusti partioliikkeen?|Robert Baden-Powell (1857–1941)
+Mikä on partiolaisten tunnuslause Suomessa?|Ole valmis
+Kuka ruotsalainen aloitti ilmastolakon vuonna 2018?|Greta Thunberg (s. 2003)
+Missä kaupungissa jaetaan Nobelin rauhanpalkinto?|Oslossa
+Kuka pakistanilaistyttö sai Nobelin rauhanpalkinnon vuonna 2014?|Malala Yousafzai (s. 1997)
+Missä kaupungissa sijaitsee Kansainvälinen tuomioistuin?|Haagissa
+
+Mikä on Suomen yleinen hätänumero?|112
+Mihin numeroon Suomessa soitetaan, kun tarvitsee kiireellistä päivystysapua mutta ei ole hengenvaaraa?|116 117:ään
+Minkä ikäisenä Suomessa voi suorittaa B-ajokortin ilman poikkeuslupaa?|18-vuotiaana
+Mikä on Suomessa taajaman yleisnopeusrajoitus?|50 km/h
+Mikä on Suomen moottoriteiden suurin sallittu nopeus?|120 km/h
+Mikä on rattijuopumuksen promilleraja Suomessa?|0,5 promillea
+Mikä on törkeän rattijuopumuksen promilleraja Suomessa?|1,2 promillea
+Minkä ikäinen voi ostaa väkeviä alkoholijuomia Suomessa?|20-vuotias
+Minkä ikäisenä nuori saavuttaa rikosoikeudellisen vastuun Suomessa?|15-vuotiaana
+Mihin ikään oppivelvollisuus Suomessa nykyisin päättyy?|18 vuoteen
+
+Kuinka monta vuosiluokkaa on Suomen peruskoulussa?|Yhdeksän
+Mikä on lukion päättävä koe?|Ylioppilastutkinto
+Mikä arvosana on ylioppilastutkinnon paras?|Laudatur
+Mikä arvosana on ylioppilastutkinnossa hylätty?|Improbatur
+Mikä kansainvälinen tutkimus vertaa 15-vuotiaiden osaamista ja teki Suomesta kuuluisan?|Pisa
+Mikä on Suomen vanhin yliopisto?|Helsingin yliopisto
+Missä kaupungissa Helsingin yliopisto perustettiin vuonna 1640?|Turussa
+Mikä yliopisto syntyi Teknillisen korkeakoulun, Kauppakorkeakoulun ja Taideteollisen korkeakoulun yhdistyessä?|Aalto-yliopisto
+Missä kaupungissa on Lapin yliopisto?|Rovaniemellä
+Mikä on kandidaatin tutkinnon laajuus opintopisteinä?|180
+
+Mikä on Suomen miesten asevelvollisuuden vaihtoehtona suoritettava palvelus?|Siviilipalvelus
+Minä vuonna naisten vapaaehtoinen asepalvelus alkoi Suomessa?|1995|1985;1995;2000;2005
+Kuinka monta päivää lyhin varusmiespalvelus kestää Suomessa?|165|120;165;255;347
+Kuka on Suomen puolustusvoimien ylipäällikkö?|Tasavallan presidentti
+Missä kaupungissa on Reserviupseerikoulu?|Haminassa
+Mikä on Suomen itsenäisyyspäivän vastaanoton lempinimi?|Linnan juhlat
+Milloin on Suomen itsenäisyyspäivä?|6. joulukuuta
+Milloin vietetään J. V. Snellmanin päivää?|12. toukokuuta
+Mikä päivä on ruotsalaisuuden päivä Suomessa?|6. marraskuuta (Kustaa Aadolfin päivä)
+Kuinka monta lääniä Suomessa oli vuosina 1997–2009?|Kuusi
+
+Missä kaupungissa ei ole hovioikeutta?|Tampereella|Turussa;Vaasassa;Tampereella;Rovaniemellä
+Missä tuomioistuimessa rikosasiat käsitellään ensimmäisenä?|Käräjäoikeudessa
+Kuka johtaa syyttäjälaitosta?|Valtakunnansyyttäjä
+Kuka valvoo hallituksen toimien laillisuutta ja istuu valtioneuvoston istunnoissa?|Oikeuskansleri
+Mikä virasto kerää verot?|Verohallinto
+Mikä on Suomen Pankin sijaintikaupunki?|Helsinki
+Mikä poliisin yksikkö tutkii vakavaa ja järjestäytynyttä rikollisuutta?|Keskusrikospoliisi
+Mistä sanoista tulee lyhenne Supo?|Suojelupoliisi
+Mikä on Suomen ankarin rangaistus?|Elinkautinen vankeus
+Mikä on Ruotsin valtion alkoholimyymäläketjun nimi?|Systembolaget
+
+Kuinka monta asukasta Suomessa on suunnilleen?|5,6 miljoonaa|4,6 miljoonaa;5,6 miljoonaa;6,6 miljoonaa;7,6 miljoonaa
+Mikä on Suomen väkiluvultaan suurin kaupunki Helsingin jälkeen?|Espoo
+Mikä on väkiluvultaan Suomen kolmanneksi suurin kaupunki?|Tampere
+Kuinka monta kuntaa Ahvenanmaalla on?|16|10;16;22;28
+Mikä on Ahvenanmaan ainoa virallinen kieli?|Ruotsi
+Millä sanalla kuvataan Ahvenanmaan asemaa, jossa alueella ei saa pitää sotajoukkoja?|Demilitarisoitu
+Mikä alkuperäiskansa asuu Suomen, Ruotsin, Norjan ja Venäjän pohjoisosissa?|Saamelaiset
+Missä kunnassa on Saamelaiskulttuurikeskus Sajos?|Inarissa
+Mikä vähemmistö on asunut Suomessa jo 1500-luvulta ja tunnetaan naisten näyttävistä puvuista?|Romanit
+Mikä on Suomen toinen kansankirkko evankelis-luterilaisen kirkon ohella?|Ortodoksinen kirkko
+
+Mikä on maailman suurin uskonto kannattajamäärältään?|Kristinusko
+Kuinka monta jäsenvaltiota YK:ssa on?|193|153;173;193;213
+Milloin vietetään YK:n päivää?|24. lokakuuta
+Milloin vietetään kansainvälistä naistenpäivää?|8. maaliskuuta
+Milloin vietetään Suomessa äitienpäivää?|Toukokuun toisena sunnuntaina
+Milloin vietetään Suomessa isänpäivää?|Marraskuun toisena sunnuntaina
+Minä päivänä vietetään Maan päivää (Earth Day)?|22. huhtikuuta
+Kuka toimii eduskunnan täysistuntojen puheenjohtajana?|Eduskunnan puhemies
+Mikä suomalainen kansalaisjärjestö järjestää Roosa nauha -keräyksen?|Syöpäsäätiö
+Minkä syövän tutkimusta Roosa nauha -keräys tuo erityisesti esiin?|Rintasyövän
+
+Mikä marraskuussa miesten terveyttä edistävä viiksikampanja tunnetaan?|Movember
+Mikä suomalainen innovaatio on äitiyteen liittyvä Kelan antama laatikko?|Äitiyspakkaus
+Minä vuonna samaa sukupuolta olevien avioliitot tulivat mahdollisiksi Suomessa?|2017|2002;2010;2014;2017
+Mikä maa salli ensimmäisenä samaa sukupuolta olevien avioliitot vuonna 2001?|Alankomaat
+Mikä maa myönsi naisille ensimmäisenä äänioikeuden vuonna 1893?|Uusi-Seelanti
+Mikä liike nousi vuonna 2017 seksuaalista häirintää vastaan aihetunnisteella?|Metoo
+Mikä liike syntyi mustien kohtaaman poliisiväkivallan vastustamiseksi?|Black Lives Matter
+Mitä h-kirjain tarkoittaa lyhenteessä HLBT?|Homoja
+Minkä asian parissa työskentelee YK:n järjestö UNHCR?|Pakolaisten
+Mikä on hakijan virallinen nimitys, kun hän hakee suojelua toisesta maasta?|Turvapaikanhakija
+
+Mikä on Suomen suurin sanomalehti levikiltään?|Helsingin Sanomat
+Mitkä kaksi ovat Suomen suurimmat iltapäivälehdet?|Ilta-Sanomat ja Iltalehti
+Mikä on Suomen kansallinen yleisradioyhtiö?|Yle
+Mikä oli Helsingin Sanomien nimi ennen vuotta 1904?|Päivälehti
+Kuka perusti Päivälehden?|Eero Erkko (1860–1927)
+Mistä sanasta tulee avustusjärjestön lyhenne KUA?|Kirkon Ulkomaanavusta
+Mikä vuotuinen keräys järjestetään SPR:n toimesta syksyllä?|Nälkäpäivä
+Mikä naisten maanpuolustusjärjestö lakkautettiin Suomessa vuonna 1944?|Lotta Svärd
+Kenen teoksessa "Vänrikki Stoolin tarinat" esiintyy Lotta Svärd?|J. L. Runebergin (1804–77)
+Mikä sana tarkoittaa vuokralaisen maksamaa vakuutta asunnosta?|Takuuvuokra
