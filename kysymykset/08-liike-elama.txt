@@ -83,7 +83,7 @@ Mikä helsinkiläinen tavaratalo on tunnettu Hulluista Päivistä?|Stockmann
 Minkä väriset ovat Hullujen Päivien kassit?|Keltaiset
 Missä kaupungissa Tuurin kyläkauppa sijaitsee?|Alavudella|Alavudella;Ähtärissä;Kurikassa;Seinäjoella
 Kuka tuli tunnetuksi Tuurin kyläkauppiaana?|Vesa Keskinen (s. 1967)
-Mikä Turun seudulta lähtöisin oleva hampurilaisketju on Suomen suurin?|Hesburger
+Mikä Turun seudulta lähtöisin oleva hampurilaisketju on ravintoloiden määrällä mitattuna Suomen suurin?|Hesburger
 Kuka perusti Hesburgerin?|Heikki Salmela (s. 1946)
 
 Mikä suomalainen yritys toi markkinoille vähälaktoosiset HYLA-tuotteet?|Valio

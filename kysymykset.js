@@ -576,7 +576,7 @@ const KATEGORIAT={
 "Kalevala Koru"
 ],
 [
-"Minkä Lapponian koruja suunnitellut taiteilija teki Planetoidi-korun, jota prinsessa Leia kantaa Star Warsissa?",
+"Minkä Lapponian koruja suunnitellut taiteilija teki \"Planetaariset laaksot\" -korun, jota prinsessa Leia kantaa Star Warsissa?",
 "Björn Weckström (s. 1935)"
 ],
 [
@@ -3288,7 +3288,7 @@ const KATEGORIAT={
 "Vesa Keskinen (s. 1967)"
 ],
 [
-"Mikä Turun seudulta lähtöisin oleva hampurilaisketju on Suomen suurin?",
+"Mikä Turun seudulta lähtöisin oleva hampurilaisketju on ravintoloiden määrällä mitattuna Suomen suurin?",
 "Hesburger"
 ],
 [
@@ -3854,7 +3854,7 @@ const KATEGORIAT={
 "Hồ Chí Minhin kaupunki (Ho Chi Minh City)"
 ],
 [
-"Missä maassa sijaitsee Masai Maran kansallispuisto?",
+"Missä maassa sijaitsee Masai Maran luonnonsuojelualue?",
 "Keniassa"
 ],
 [
@@ -6109,7 +6109,7 @@ const KATEGORIAT={
 "Espoossa"
 ],
 [
-"Kuka maalasi \"Kaskenpolton\" (\"Raatajat rahanalaiset\")?",
+"Kuka maalasi teoksen \"Raatajat rahanalaiset\" eli \"Kaski\"?",
 "Eero Järnefelt (1863–1937)"
 ],
 [
