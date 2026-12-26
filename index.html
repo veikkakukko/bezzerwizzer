@@ -34,6 +34,8 @@ main{width:100%}
 @media(hover:hover){.ruudukko button:hover{background:var(--sini);color:#fff}.ruudukko button:hover svg{color:#fff}}
 :focus-visible{outline:3px solid #e9b949;outline-offset:-3px}
 .pieni{color:#b9c4e4;font-size:.8rem;text-align:center;margin:12px 0 0}
+#sekoita{display:block;margin:14px auto 0;min-height:46px;padding:0 24px;border:1px solid #ffffff80;border-radius:8px;background:none;color:#fff;font-weight:500}
+#sekoita:active{background:#fff;color:var(--sini)}
 @media(min-width:700px){.ruudukko{grid-template-columns:repeat(5,1fr)}.ruudukko svg{width:54px;height:54px}}
 #peli .kortti{max-width:680px;display:flex;flex-direction:column;min-height:min(520px,calc(100dvh - 90px))}
 .sisus{flex:1;padding:24px clamp(18px,5vw,44px);display:flex;flex-direction:column;justify-content:center;gap:22px}
@@ -61,7 +63,8 @@ main{width:100%}
 <main>
 <section id="alku">
  <div class="kortti"><div class="palkki"><h1>Kategoriat</h1></div><div class="ruudukko" id="ruudukko"></div></div>
- <p class="pieni">Epävirallinen lisäkysymyspakka, 2&nbsp;000 kysymystä</p>
+ <button id="sekoita">Sekoita kysymykset</button>
+ <p class="pieni" id="tila" role="status">Epävirallinen lisäkysymyspakka, 2&nbsp;000 kysymystä</p>
 </section>
 <section id="peli" hidden>
  <div class="kortti" id="kortti">
@@ -128,6 +131,13 @@ function paljasta(){
 }
 function reitti(){const id=location.hash.slice(1),on=Object.hasOwn(KATEGORIAT,id);$('alku').hidden=on;$('peli').hidden=!on;if(on)uusi(id);scrollTo(0,0)}
 for(const id in KATEGORIAT){const b=document.createElement('button');b.innerHTML=kuva(id)+'<b></b>';b.lastChild.textContent=KATEGORIAT[id].n;b.onclick=()=>location.hash=id;$('ruudukko').append(b)}
+// Uusi peli-istunto: kaikki pakat sekoitetaan alusta.
+const TILA=$('tila').textContent;let ajastin;
+$('sekoita').onclick=()=>{
+ pakat={};for(const id in KATEGORIAT)pakat[id]=sekoita([...KATEGORIAT[id].k.keys()]);
+ try{localStorage.setItem(AVAIN,JSON.stringify(pakat))}catch{}
+ $('tila').textContent='Kaikki kategoriat sekoitettu';clearTimeout(ajastin);ajastin=setTimeout(()=>$('tila').textContent=TILA,3000);
+};
 const sulje=()=>{location.hash=''};
 $('nappi').onclick=()=>auki?sulje():paljasta();
 $('takaisin').onclick=sulje;
